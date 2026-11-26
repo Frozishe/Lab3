@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторна робота №3 — Динамічні медіа-картки</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">LOGO</div>
+    <nav class="nav">
+      <a href="#">Topic 1</a>
+      <a href="#">Topic 2</a>
+      <a href="#">Topic 3</a>
+      <a href="#">Topic 4</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Форма додавання картки -->
+    <section class="form-section">
+      <h2>Додати медіа-картку</h2>
+      <form id="card-form">
+        <input type="text" id="title" placeholder="Заголовок" required>
+        <input type="text" id="description" placeholder="Опис" required>
+        <select id="image-select">
+          <!-- опції заповнюються з JS із константи IMAGES -->
+        </select>
+        <button type="submit">Додати</button>
+      </form>
+    </section>
+
+    <!-- Інформаційний блок -->
+    <section class="info-block">
+      Кількість доданих карток: <strong id="cards-count">0</strong>
+    </section>
+
+    <!-- Сітка медіа-карток -->
+    <section id="cards" class="cards"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-block">Футер 1</div>
+    <div class="footer-block">Футер 2</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
